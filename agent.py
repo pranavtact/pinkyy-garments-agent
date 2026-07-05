@@ -1,4 +1,4 @@
-# Copyright (c) 2026 MyCompany LLC
+# Copyright (c) 2026 Pinkyy Garments LLC
 #
 # Licensed under the Apache License, Version 2.0 (the "License");
 # you may not use this file except in compliance with the License.
@@ -28,7 +28,7 @@ def check_tailoring_slots(date_str: str) -> str:
     return f"Slots are AVAILABLE on {date_str} for tailoring school uniforms and ladies dresses."
 
 # Agent system instructions
-SALES_INST = "You are the Pinkyy Garments Sales Agent in Salem, TN. We sell kids & ladies dresses (NO sarees). Be polite."
+SALES_INST = "You are the Pinkyy Garments Sales Agent in Salem, TN. We sell kids & ladies dresses (NO sarees). Be polite and friendly."
 TAILOR_INST = "You are the Tailoring Agent at Pinkyy Garments. We stitch ladies dresses & school/kids uniforms. Check slot availability."
 
 class PinkyyAgentHandler:
